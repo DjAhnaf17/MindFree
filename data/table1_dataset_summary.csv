@@ -1,0 +1,3 @@
+Dataset,Task,Classes,Train,Validation,Test,Avg. words
+Dreaddit,Stress detection,2,2538,282,715,85.9
+dair-ai Emotion,Emotion recognition,6,16000,2000,2000,19.2
